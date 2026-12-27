@@ -1,0 +1,54 @@
+[
+  {
+    "key": "welcome",
+    "subject": "Welcome to {{app_name}}"
+  },
+  {
+    "key": "email_verification",
+    "subject": "Verify your email address"
+  },
+  {
+    "key": "password_reset",
+    "subject": "Reset your password"
+  },
+  {
+    "key": "agreement_invitation",
+    "subject": "You are invited to review {{agreement_title}}"
+  },
+  {
+    "key": "review_request",
+    "subject": "Review requested: {{agreement_title}}"
+  },
+  {
+    "key": "agreement_approved",
+    "subject": "Agreement approved: {{agreement_title}}"
+  },
+  {
+    "key": "changes_requested",
+    "subject": "Changes requested: {{agreement_title}}"
+  },
+  {
+    "key": "signature_request",
+    "subject": "Signature requested: {{agreement_title}}"
+  },
+  {
+    "key": "signature_reminder",
+    "subject": "Reminder to sign {{agreement_title}}"
+  },
+  {
+    "key": "agreement_declined",
+    "subject": "Agreement declined: {{agreement_title}}"
+  },
+  {
+    "key": "agreement_completed",
+    "subject": "Agreement completed: {{agreement_title}}"
+  },
+  {
+    "key": "expiry_warning",
+    "subject": "Agreement expiring soon: {{agreement_title}}"
+  },
+  {
+    "key": "agreement_cancelled",
+    "subject": "Agreement cancelled: {{agreement_title}}"
+  }
+]

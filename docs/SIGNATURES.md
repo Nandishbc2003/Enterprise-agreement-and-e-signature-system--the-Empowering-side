@@ -1,0 +1,3 @@
+# Electronic Signatures and Evidence
+
+Methods: draw on canvas (clear/undo in the pad), upload PNG/JPEG (validated, blank rejected, max 2 MB), or typed name rendered as an image. Consent is mandatory. Evidence records signer, method, UTC timestamp, local date/time/weekday/timezone, IP, user agent, document checksum, consent, and a hash-chained event hash. Location is captured only with browser permission and organization policy (`disabled|optional|required`); latitude/longitude/accuracy/timezone/consent/retention are stored. This is electronic signature evidence, not certificate-backed digital signature or Aadhaar eSign; those require contracted providers.

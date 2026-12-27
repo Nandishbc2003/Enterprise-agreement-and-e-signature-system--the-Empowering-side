@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<style>
+  body { margin:0; font-family: Inter, Arial, sans-serif; color:#172033; }
+  .wrap { border:2px dashed #7c8db5; border-radius:16px; background:#fff; padding:10px; }
+  canvas { width:100%; height:190px; display:block; touch-action:none; background:linear-gradient(#fff,#f8faff); border-radius:12px; cursor:crosshair; }
+  .bar { display:flex; gap:8px; align-items:center; justify-content:space-between; margin-top:8px; flex-wrap:wrap; }
+  button { border:0; border-radius:999px; padding:8px 14px; font-weight:700; cursor:pointer; background:#e8edff; color:#243b8f; }
+  button:hover { background:#d6deff; }
+  .hint { font-size:13px; color:#5b6880; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <canvas id="pad" width="900" height="300" aria-label="Draw your signature"></canvas>
+  <div class="bar">
+    <span class="hint" id="hint">Draw with mouse, finger, or stylus.</span>
+    <span>
+      <button type="button" id="undo">Undo stroke</button>
+      <button type="button" id="clear">Clear</button>
+    </span>
+  </div>
+</div>
+<script>
+function sendMessage(type, data) {
+  window.parent.postMessage(Object.assign({isStreamlitMessage:true, type:type}, data), "*");
+}
+function setValue(value) { sendMessage("streamlit:setComponentValue", {value:value}); }
+function setHeight() { sendMessage("streamlit:setFrameHeight", {height: document.body.scrollHeight + 8}); }
+const canvas = document.getElementById("pad");
+const ctx = canvas.getContext("2d");
+let drawing = false;
+let strokes = [];
+let current = [];
+function setup() {
+  ctx.lineWidth = 4;
+  ctx.lineCap = "round";
+  ctx.lineJoin = "round";
+  ctx.strokeStyle = "#142040";
+}
+function redraw() {
+  ctx.clearRect(0,0,canvas.width,canvas.height);
+  setup();
+  strokes.forEach(stroke => {
+    if (!stroke.length) return;
+    ctx.beginPath();
+    ctx.moveTo(stroke[0].x, stroke[0].y);
+    stroke.slice(1).forEach(p => ctx.lineTo(p.x,p.y));
+    ctx.stroke();
+  });
+  document.getElementById("hint").textContent = strokes.length ? strokes.length + " stroke(s) captured." : "Draw with mouse, finger, or stylus.";
+  setValue(strokes.length ? {data_url: canvas.toDataURL("image/png"), strokes: strokes.length} : null);
+}
+function point(event) {
+  const rect = canvas.getBoundingClientRect();
+  return {x:(event.clientX-rect.left) * canvas.width / rect.width, y:(event.clientY-rect.top) * canvas.height / rect.height};
+}
+canvas.addEventListener("pointerdown", event => {
+  event.preventDefault();
+  canvas.setPointerCapture(event.pointerId);
+  drawing = true;
+  current = [point(event)];
+});
+canvas.addEventListener("pointermove", event => {
+  if (!drawing) return;
+  event.preventDefault();
+  const p = point(event);
+  const last = current[current.length-1];
+  setup();
+  ctx.beginPath(); ctx.moveTo(last.x,last.y); ctx.lineTo(p.x,p.y); ctx.stroke();
+  current.push(p);
+});
+function finish(event) {
+  if (!drawing) return;
+  drawing = false;
+  if (current.length > 1) strokes.push(current);
+  current = [];
+  redraw();
+}
+canvas.addEventListener("pointerup", finish);
+canvas.addEventListener("pointercancel", finish);
+document.getElementById("clear").addEventListener("click", () => { strokes=[]; redraw(); });
+document.getElementById("undo").addEventListener("click", () => { strokes.pop(); redraw(); });
+window.addEventListener("message", event => {
+  if (event.data.type === "streamlit:render") setHeight();
+});
+sendMessage("streamlit:componentReady", {apiVersion:1});
+setHeight();
+</script>
+</body>
+</html>

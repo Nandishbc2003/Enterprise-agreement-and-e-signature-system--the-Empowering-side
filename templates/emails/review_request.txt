@@ -1,0 +1,11 @@
+Hello {{recipient_name}},
+
+{{message}}
+
+Agreement: {{agreement_title}}
+Sender: {{sender_name}}
+Secure link: {{action_url}}
+Expiry: {{expiry}}
+Support: {{support_contact}}
+
+Do not forward secure signing links. Confidential documents are not attached by default.

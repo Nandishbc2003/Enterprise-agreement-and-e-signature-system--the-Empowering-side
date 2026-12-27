@@ -1,0 +1,112 @@
+{
+  "template_number": 59,
+  "slug": "profit_sharing_agreement",
+  "name": "Profit sharing agreement",
+  "category": "Financial agreements",
+  "description": "Drafting aid for a profit sharing agreement covering principal or investment amount, purpose, disbursement, interest or return, repayment schedule, security, default, and settlement obligations.",
+  "usage_instructions": "Select this template for profit sharing matters, complete the relevant party, financial, term, and category fields, review every clause for your jurisdiction, and obtain legal review before use.",
+  "body": "1. Parties and definitions\nThis {{agreement_title}} is made between {{first_party_full_name}} of {{first_party_company_name}}, {{first_party_address_line_1}}, {{first_party_city}}, {{first_party_state}}, {{first_party_country}} (First Party) and {{second_party_full_name}} of {{second_party_company_name}}, {{second_party_address_line_1}}, {{second_party_city}}, {{second_party_state}}, {{second_party_country}} (Second Party). References to this agreement include its annexures and signed electronic records.\n\n2. Purpose and scope\nThe purpose of this Profit sharing agreement is to record the parties rights and obligations concerning profit sharing. The scope covers principal or investment amount, purpose, disbursement, interest or return, repayment schedule, security, default, and settlement obligations. Specific scope: {{scope_of_agreement}}. Purpose recorded by the parties: {{purpose_of_agreement}}.\n\n3. Term\nThis agreement takes effect on {{agreement_effective_date}} and continues until {{agreement_expiry_date}}, unless terminated earlier under this agreement or extended in writing by the parties.\n\n4. Responsibilities and obligations\nThe receiving party shall apply funds only for the stated purpose, maintain repayment records, notify default risk promptly, and provide information reasonably requested. First Party responsibilities: {{responsibilities_of_first_party}}. Second Party responsibilities: {{responsibilities_of_second_party}}.\n\n5. Commercial terms\nInterest, installments, taxes, charges, prepayment, late penalty, and appropriation of payments must be read with the financial fields. Total value: {{currency}} {{agreement_total_value}}. Payment terms: {{payment_terms}}.\n\n6. Confidentiality, liability and compliance\nEach party shall protect confidential information received under this agreement and comply with applicable law. Confidentiality terms: {{confidentiality_clause}}. Liability terms: {{liability_clause}}. Neither party excludes liability that cannot lawfully be excluded.\n\n7. General and special terms\nGeneral terms: {{general_terms}}. Special terms: {{special_terms}}. Custom clause: {{custom_clause}}.\n\n8. Termination\nTermination terms: {{termination_clause}}. Notice period: {{termination_notice_period}}. Termination does not affect accrued rights, payment for work properly performed, confidentiality, or clauses intended to survive.\n\n9. Dispute resolution and governing law\nDispute resolution: {{dispute_resolution_clause}}. Governing law and jurisdiction: {{governing_law}}. The parties should first attempt good faith negotiation between authorized representatives.\n\n10. Notices, annexures and signatures\nNotices may be sent to the email addresses recorded in this agreement. Annexure: {{annexure_title}}. {{annexure_content}}. By signing electronically, each signer confirms authority, consent to electronic records, and acceptance of this version of the agreement.",
+  "clauses": [
+    {
+      "title": "1. Parties and definitions",
+      "body": "This {{agreement_title}} is made between {{first_party_full_name}} of {{first_party_company_name}}, {{first_party_address_line_1}}, {{first_party_city}}, {{first_party_state}}, {{first_party_country}} (First Party) and {{second_party_full_name}} of {{second_party_company_name}}, {{second_party_address_line_1}}, {{second_party_city}}, {{second_party_state}}, {{second_party_country}} (Second Party). References to this agreement include its annexures and signed electronic records."
+    },
+    {
+      "title": "2. Purpose and scope",
+      "body": "The purpose of this Profit sharing agreement is to record the parties rights and obligations concerning profit sharing. The scope covers principal or investment amount, purpose, disbursement, interest or return, repayment schedule, security, default, and settlement obligations. Specific scope: {{scope_of_agreement}}. Purpose recorded by the parties: {{purpose_of_agreement}}."
+    },
+    {
+      "title": "3. Term",
+      "body": "This agreement takes effect on {{agreement_effective_date}} and continues until {{agreement_expiry_date}}, unless terminated earlier under this agreement or extended in writing by the parties."
+    },
+    {
+      "title": "4. Responsibilities and obligations",
+      "body": "The receiving party shall apply funds only for the stated purpose, maintain repayment records, notify default risk promptly, and provide information reasonably requested. First Party responsibilities: {{responsibilities_of_first_party}}. Second Party responsibilities: {{responsibilities_of_second_party}}."
+    },
+    {
+      "title": "5. Commercial terms",
+      "body": "Interest, installments, taxes, charges, prepayment, late penalty, and appropriation of payments must be read with the financial fields. Total value: {{currency}} {{agreement_total_value}}. Payment terms: {{payment_terms}}."
+    },
+    {
+      "title": "6. Confidentiality, liability and compliance",
+      "body": "Each party shall protect confidential information received under this agreement and comply with applicable law. Confidentiality terms: {{confidentiality_clause}}. Liability terms: {{liability_clause}}. Neither party excludes liability that cannot lawfully be excluded."
+    },
+    {
+      "title": "7. General and special terms",
+      "body": "General terms: {{general_terms}}. Special terms: {{special_terms}}. Custom clause: {{custom_clause}}."
+    },
+    {
+      "title": "8. Termination",
+      "body": "Termination terms: {{termination_clause}}. Notice period: {{termination_notice_period}}. Termination does not affect accrued rights, payment for work properly performed, confidentiality, or clauses intended to survive."
+    },
+    {
+      "title": "9. Dispute resolution and governing law",
+      "body": "Dispute resolution: {{dispute_resolution_clause}}. Governing law and jurisdiction: {{governing_law}}. The parties should first attempt good faith negotiation between authorized representatives."
+    },
+    {
+      "title": "10. Notices, annexures and signatures",
+      "body": "Notices may be sent to the email addresses recorded in this agreement. Annexure: {{annexure_title}}. {{annexure_content}}. By signing electronically, each signer confirms authority, consent to electronic records, and acceptance of this version of the agreement."
+    }
+  ],
+  "relevant_fields": [
+    "agreement_title",
+    "agreement_type",
+    "agreement_category",
+    "agreement_reference_number",
+    "agreement_effective_date",
+    "agreement_expiry_date",
+    "agreement_language",
+    "first_party_full_name",
+    "first_party_company_name",
+    "first_party_email",
+    "first_party_mobile_number",
+    "first_party_address_line_1",
+    "first_party_city",
+    "first_party_state",
+    "first_party_country",
+    "second_party_full_name",
+    "second_party_company_name",
+    "second_party_email",
+    "second_party_mobile_number",
+    "second_party_address_line_1",
+    "second_party_city",
+    "second_party_state",
+    "second_party_country",
+    "agreement_total_value",
+    "currency",
+    "payment_terms",
+    "scope_of_agreement",
+    "purpose_of_agreement",
+    "general_terms",
+    "special_terms",
+    "responsibilities_of_first_party",
+    "responsibilities_of_second_party",
+    "confidentiality_clause",
+    "liability_clause",
+    "termination_clause",
+    "termination_notice_period",
+    "dispute_resolution_clause",
+    "governing_law",
+    "first_witness_name",
+    "second_witness_name",
+    "custom_clause",
+    "annexure_title",
+    "annexure_content",
+    "advance_payment",
+    "security_deposit",
+    "remaining_balance",
+    "payment_method",
+    "payment_frequency",
+    "payment_due_date",
+    "interest_rate",
+    "late_payment_penalty",
+    "installment_amount",
+    "number_of_installments",
+    "refund_amount",
+    "invoice_reference"
+  ],
+  "jurisdiction": "Configurable",
+  "language": "English",
+  "version": 1,
+  "is_system": true
+}

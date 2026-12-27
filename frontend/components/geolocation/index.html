@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<style>
+  body { margin:0; font-family: Inter, Arial, sans-serif; color:#172033; }
+  .box { border:1px solid #d8e0f3; border-radius:16px; padding:14px; background:#f8faff; }
+  button { border:0; border-radius:999px; padding:10px 16px; font-weight:800; cursor:pointer; margin-right:8px; }
+  .primary { background:#3157d5; color:white; }
+  .secondary { background:#e8edff; color:#243b8f; }
+  p { margin:0 0 12px; line-height:1.45; }
+  #status { margin-top:10px; font-size:14px; color:#42506a; }
+</style>
+</head>
+<body>
+<div class="box">
+  <p><strong>Location evidence is optional unless your organization requires it.</strong><br/>Your browser will ask permission. Coordinates are captured only if you allow it.</p>
+  <button class="primary" id="allow" type="button">Allow location</button>
+  <button class="secondary" id="decline" type="button">Continue without location</button>
+  <div id="status"></div>
+</div>
+<script>
+function sendMessage(type, data) { window.parent.postMessage(Object.assign({isStreamlitMessage:true, type:type}, data), "*"); }
+function setValue(value) { sendMessage("streamlit:setComponentValue", {value:value}); }
+function setHeight() { sendMessage("streamlit:setFrameHeight", {height: document.body.scrollHeight + 8}); }
+const status = document.getElementById("status");
+const timezone = Intl.DateTimeFormat().resolvedOptions().timeZone || "Asia/Kolkata";
+document.getElementById("decline").addEventListener("click", () => {
+  status.textContent = "Location declined. You can continue if policy allows.";
+  setValue({permission_status:"denied", timezone:timezone, captured_at:new Date().toISOString()});
+});
+document.getElementById("allow").addEventListener("click", () => {
+  if (!navigator.geolocation) {
+    status.textContent = "Location is unavailable in this browser.";
+    setValue({permission_status:"unavailable", timezone:timezone, captured_at:new Date().toISOString()});
+    return;
+  }
+  status.textContent = "Waiting for browser permission...";
+  navigator.geolocation.getCurrentPosition(position => {
+    status.textContent = "Location captured with your permission.";
+    setValue({
+      permission_status:"granted",
+      latitude:position.coords.latitude,
+      longitude:position.coords.longitude,
+      accuracy:position.coords.accuracy,
+      timezone:timezone,
+      captured_at:new Date(position.timestamp).toISOString()
+    });
+  }, error => {
+    let state = "error";
+    if (error.code === error.PERMISSION_DENIED) state = "denied";
+    if (error.code === error.POSITION_UNAVAILABLE) state = "unavailable";
+    if (error.code === error.TIMEOUT) state = "timeout";
+    status.textContent = "Location status: " + state + ".";
+    setValue({permission_status:state, timezone:timezone, captured_at:new Date().toISOString(), error:error.message});
+  }, {enableHighAccuracy:true, timeout:10000, maximumAge:0});
+});
+window.addEventListener("message", event => { if (event.data.type === "streamlit:render") setHeight(); });
+sendMessage("streamlit:componentReady", {apiVersion:1});
+setHeight();
+</script>
+</body>
+</html>

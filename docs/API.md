@@ -1,0 +1,3 @@
+# API
+
+Base: `/api/v1`. Auth: Bearer JWT from `POST /auth/login`, refresh rotation via `POST /auth/refresh`, or API client key/secret headers. Interactive docs at `/docs`. Groups: auth, templates, fields, agreements (CRUD, duplicate, archive, restore, share, comments, documents, certificate, send, cancel, submit-review, approval), signing (context, fields, sign, decline, request-changes, evidence), contacts, notifications, communications, dashboard, reports, users, roles, settings, API clients, audit logs, backup/restore, health/readiness. Errors return `{error: {code, message}}` with appropriate HTTP status. Rate limiting returns 429 with Retry-After.

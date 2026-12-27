@@ -1,0 +1,5700 @@
+[
+  {
+    "number": 1,
+    "field_key": "agreement_id",
+    "label": "Agreement ID",
+    "section_code": "A",
+    "section": "Agreement information",
+    "field_type": "text",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 1,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 2,
+    "field_key": "agreement_title",
+    "label": "Agreement title",
+    "section_code": "A",
+    "section": "Agreement information",
+    "field_type": "text",
+    "required": true,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 2,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 3,
+    "field_key": "agreement_type",
+    "label": "Agreement type",
+    "section_code": "A",
+    "section": "Agreement information",
+    "field_type": "text",
+    "required": true,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 3,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 4,
+    "field_key": "agreement_category",
+    "label": "Agreement category",
+    "section_code": "A",
+    "section": "Agreement information",
+    "field_type": "text",
+    "required": true,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 4,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 5,
+    "field_key": "agreement_reference_number",
+    "label": "Agreement reference number",
+    "section_code": "A",
+    "section": "Agreement information",
+    "field_type": "text",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 5,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 6,
+    "field_key": "agreement_description",
+    "label": "Agreement description",
+    "section_code": "A",
+    "section": "Agreement information",
+    "field_type": "textarea",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 5000
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 6,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 7,
+    "field_key": "agreement_creation_date",
+    "label": "Agreement creation date",
+    "section_code": "A",
+    "section": "Agreement information",
+    "field_type": "date",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 7,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 8,
+    "field_key": "agreement_effective_date",
+    "label": "Agreement effective date",
+    "section_code": "A",
+    "section": "Agreement information",
+    "field_type": "date",
+    "required": true,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 8,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 9,
+    "field_key": "agreement_commencement_date",
+    "label": "Agreement commencement date",
+    "section_code": "A",
+    "section": "Agreement information",
+    "field_type": "date",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 9,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 10,
+    "field_key": "agreement_expiry_date",
+    "label": "Agreement expiry date",
+    "section_code": "A",
+    "section": "Agreement information",
+    "field_type": "date",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 10,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 11,
+    "field_key": "agreement_duration",
+    "label": "Agreement duration",
+    "section_code": "A",
+    "section": "Agreement information",
+    "field_type": "text",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 11,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 12,
+    "field_key": "agreement_renewal_date",
+    "label": "Agreement renewal date",
+    "section_code": "A",
+    "section": "Agreement information",
+    "field_type": "date",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 12,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 13,
+    "field_key": "agreement_status",
+    "label": "Agreement status",
+    "section_code": "A",
+    "section": "Agreement information",
+    "field_type": "select",
+    "required": false,
+    "default_value": "",
+    "options": [
+      "Draft",
+      "Pending Review",
+      "Changes Requested",
+      "Approved",
+      "Ready to Send",
+      "Sent",
+      "Viewed",
+      "Partially Signed",
+      "Completed",
+      "Declined",
+      "Expired",
+      "Cancelled",
+      "Archived"
+    ],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 13,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 14,
+    "field_key": "agreement_language",
+    "label": "Agreement language",
+    "section_code": "A",
+    "section": "Agreement information",
+    "field_type": "text",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 14,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 15,
+    "field_key": "agreement_priority",
+    "label": "Agreement priority",
+    "section_code": "A",
+    "section": "Agreement information",
+    "field_type": "select",
+    "required": false,
+    "default_value": "",
+    "options": [
+      "Low",
+      "Normal",
+      "High",
+      "Urgent"
+    ],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 15,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 16,
+    "field_key": "first_party_full_name",
+    "label": "First party full name",
+    "section_code": "B",
+    "section": "First party information",
+    "field_type": "text",
+    "required": true,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 16,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 17,
+    "field_key": "first_party_entity_type",
+    "label": "First party entity type",
+    "section_code": "B",
+    "section": "First party information",
+    "field_type": "text",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 17,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 18,
+    "field_key": "first_party_company_name",
+    "label": "First party company name",
+    "section_code": "B",
+    "section": "First party information",
+    "field_type": "text",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 18,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 19,
+    "field_key": "first_party_contact_person",
+    "label": "First party contact person",
+    "section_code": "B",
+    "section": "First party information",
+    "field_type": "text",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 19,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 20,
+    "field_key": "first_party_designation",
+    "label": "First party designation",
+    "section_code": "B",
+    "section": "First party information",
+    "field_type": "text",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 20,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 21,
+    "field_key": "first_party_email",
+    "label": "First party email",
+    "section_code": "B",
+    "section": "First party information",
+    "field_type": "email",
+    "required": true,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 21,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 22,
+    "field_key": "first_party_mobile_number",
+    "label": "First party mobile number",
+    "section_code": "B",
+    "section": "First party information",
+    "field_type": "phone",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 22,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 23,
+    "field_key": "first_party_alternate_number",
+    "label": "First party alternate number",
+    "section_code": "B",
+    "section": "First party information",
+    "field_type": "phone",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 23,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 24,
+    "field_key": "first_party_address_line_1",
+    "label": "First party address line 1",
+    "section_code": "B",
+    "section": "First party information",
+    "field_type": "text",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 24,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 25,
+    "field_key": "first_party_address_line_2",
+    "label": "First party address line 2",
+    "section_code": "B",
+    "section": "First party information",
+    "field_type": "text",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 25,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 26,
+    "field_key": "first_party_city",
+    "label": "First party city",
+    "section_code": "B",
+    "section": "First party information",
+    "field_type": "text",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 26,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 27,
+    "field_key": "first_party_district",
+    "label": "First party district",
+    "section_code": "B",
+    "section": "First party information",
+    "field_type": "text",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 27,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 28,
+    "field_key": "first_party_state",
+    "label": "First party state",
+    "section_code": "B",
+    "section": "First party information",
+    "field_type": "text",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 28,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 29,
+    "field_key": "first_party_country",
+    "label": "First party country",
+    "section_code": "B",
+    "section": "First party information",
+    "field_type": "text",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 29,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 30,
+    "field_key": "first_party_postal_code",
+    "label": "First party postal code",
+    "section_code": "B",
+    "section": "First party information",
+    "field_type": "text",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 30,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 31,
+    "field_key": "first_party_registration_number",
+    "label": "First party registration number",
+    "section_code": "B",
+    "section": "First party information",
+    "field_type": "text",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 31,
+    "is_sensitive": true,
+    "is_active": true
+  },
+  {
+    "number": 32,
+    "field_key": "first_party_tax_identification_number",
+    "label": "First party tax identification number",
+    "section_code": "B",
+    "section": "First party information",
+    "field_type": "text",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 32,
+    "is_sensitive": true,
+    "is_active": true
+  },
+  {
+    "number": 33,
+    "field_key": "first_party_authorized_representative",
+    "label": "First party authorized representative",
+    "section_code": "B",
+    "section": "First party information",
+    "field_type": "text",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 33,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 34,
+    "field_key": "first_party_representative_designation",
+    "label": "First party representative designation",
+    "section_code": "B",
+    "section": "First party information",
+    "field_type": "text",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 34,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 35,
+    "field_key": "first_party_identification_attachment",
+    "label": "First party identification attachment",
+    "section_code": "B",
+    "section": "First party information",
+    "field_type": "file",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 35,
+    "is_sensitive": true,
+    "is_active": true
+  },
+  {
+    "number": 36,
+    "field_key": "second_party_full_name",
+    "label": "Second party full name",
+    "section_code": "C",
+    "section": "Second party information",
+    "field_type": "text",
+    "required": true,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 36,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 37,
+    "field_key": "second_party_entity_type",
+    "label": "Second party entity type",
+    "section_code": "C",
+    "section": "Second party information",
+    "field_type": "text",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 37,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 38,
+    "field_key": "second_party_company_name",
+    "label": "Second party company name",
+    "section_code": "C",
+    "section": "Second party information",
+    "field_type": "text",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 38,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 39,
+    "field_key": "second_party_contact_person",
+    "label": "Second party contact person",
+    "section_code": "C",
+    "section": "Second party information",
+    "field_type": "text",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 39,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 40,
+    "field_key": "second_party_designation",
+    "label": "Second party designation",
+    "section_code": "C",
+    "section": "Second party information",
+    "field_type": "text",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 40,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 41,
+    "field_key": "second_party_email",
+    "label": "Second party email",
+    "section_code": "C",
+    "section": "Second party information",
+    "field_type": "email",
+    "required": true,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 41,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 42,
+    "field_key": "second_party_mobile_number",
+    "label": "Second party mobile number",
+    "section_code": "C",
+    "section": "Second party information",
+    "field_type": "phone",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 42,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 43,
+    "field_key": "second_party_alternate_number",
+    "label": "Second party alternate number",
+    "section_code": "C",
+    "section": "Second party information",
+    "field_type": "phone",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 43,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 44,
+    "field_key": "second_party_address_line_1",
+    "label": "Second party address line 1",
+    "section_code": "C",
+    "section": "Second party information",
+    "field_type": "text",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 44,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 45,
+    "field_key": "second_party_address_line_2",
+    "label": "Second party address line 2",
+    "section_code": "C",
+    "section": "Second party information",
+    "field_type": "text",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 45,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 46,
+    "field_key": "second_party_city",
+    "label": "Second party city",
+    "section_code": "C",
+    "section": "Second party information",
+    "field_type": "text",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 46,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 47,
+    "field_key": "second_party_district",
+    "label": "Second party district",
+    "section_code": "C",
+    "section": "Second party information",
+    "field_type": "text",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 47,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 48,
+    "field_key": "second_party_state",
+    "label": "Second party state",
+    "section_code": "C",
+    "section": "Second party information",
+    "field_type": "text",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 48,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 49,
+    "field_key": "second_party_country",
+    "label": "Second party country",
+    "section_code": "C",
+    "section": "Second party information",
+    "field_type": "text",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 49,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 50,
+    "field_key": "second_party_postal_code",
+    "label": "Second party postal code",
+    "section_code": "C",
+    "section": "Second party information",
+    "field_type": "text",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 50,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 51,
+    "field_key": "second_party_registration_number",
+    "label": "Second party registration number",
+    "section_code": "C",
+    "section": "Second party information",
+    "field_type": "text",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 51,
+    "is_sensitive": true,
+    "is_active": true
+  },
+  {
+    "number": 52,
+    "field_key": "second_party_tax_identification_number",
+    "label": "Second party tax identification number",
+    "section_code": "C",
+    "section": "Second party information",
+    "field_type": "text",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 52,
+    "is_sensitive": true,
+    "is_active": true
+  },
+  {
+    "number": 53,
+    "field_key": "second_party_authorized_representative",
+    "label": "Second party authorized representative",
+    "section_code": "C",
+    "section": "Second party information",
+    "field_type": "text",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 53,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 54,
+    "field_key": "second_party_representative_designation",
+    "label": "Second party representative designation",
+    "section_code": "C",
+    "section": "Second party information",
+    "field_type": "text",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 54,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 55,
+    "field_key": "second_party_identification_attachment",
+    "label": "Second party identification attachment",
+    "section_code": "C",
+    "section": "Second party information",
+    "field_type": "file",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 55,
+    "is_sensitive": true,
+    "is_active": true
+  },
+  {
+    "number": 56,
+    "field_key": "third_party_name",
+    "label": "Third party name",
+    "section_code": "D",
+    "section": "Third party information",
+    "field_type": "text",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 56,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 57,
+    "field_key": "third_party_entity_type",
+    "label": "Third party entity type",
+    "section_code": "D",
+    "section": "Third party information",
+    "field_type": "text",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 57,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 58,
+    "field_key": "third_party_organization",
+    "label": "Third party organization",
+    "section_code": "D",
+    "section": "Third party information",
+    "field_type": "text",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 58,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 59,
+    "field_key": "third_party_email",
+    "label": "Third party email",
+    "section_code": "D",
+    "section": "Third party information",
+    "field_type": "email",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 59,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 60,
+    "field_key": "third_party_phone",
+    "label": "Third party phone",
+    "section_code": "D",
+    "section": "Third party information",
+    "field_type": "phone",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 60,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 61,
+    "field_key": "third_party_address",
+    "label": "Third party address",
+    "section_code": "D",
+    "section": "Third party information",
+    "field_type": "text",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 61,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 62,
+    "field_key": "third_party_city",
+    "label": "Third party city",
+    "section_code": "D",
+    "section": "Third party information",
+    "field_type": "text",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 62,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 63,
+    "field_key": "third_party_state",
+    "label": "Third party state",
+    "section_code": "D",
+    "section": "Third party information",
+    "field_type": "text",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 63,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 64,
+    "field_key": "third_party_country",
+    "label": "Third party country",
+    "section_code": "D",
+    "section": "Third party information",
+    "field_type": "text",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 64,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 65,
+    "field_key": "third_party_role",
+    "label": "Third party role",
+    "section_code": "D",
+    "section": "Third party information",
+    "field_type": "text",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 65,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 66,
+    "field_key": "agreement_total_value",
+    "label": "Agreement total value",
+    "section_code": "E",
+    "section": "Financial information",
+    "field_type": "currency",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 66,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 67,
+    "field_key": "currency",
+    "label": "Currency",
+    "section_code": "E",
+    "section": "Financial information",
+    "field_type": "select",
+    "required": true,
+    "default_value": "INR",
+    "options": [
+      "INR",
+      "USD",
+      "EUR",
+      "GBP",
+      "AED",
+      "SGD"
+    ],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 67,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 68,
+    "field_key": "advance_payment",
+    "label": "Advance payment",
+    "section_code": "E",
+    "section": "Financial information",
+    "field_type": "currency",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 68,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 69,
+    "field_key": "security_deposit",
+    "label": "Security deposit",
+    "section_code": "E",
+    "section": "Financial information",
+    "field_type": "currency",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 69,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 70,
+    "field_key": "remaining_balance",
+    "label": "Remaining balance",
+    "section_code": "E",
+    "section": "Financial information",
+    "field_type": "currency",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 70,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 71,
+    "field_key": "payment_method",
+    "label": "Payment method",
+    "section_code": "E",
+    "section": "Financial information",
+    "field_type": "select",
+    "required": false,
+    "default_value": "",
+    "options": [
+      "Bank transfer",
+      "UPI",
+      "Cash",
+      "Cheque",
+      "Card",
+      "Online payment"
+    ],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 71,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 72,
+    "field_key": "payment_frequency",
+    "label": "Payment frequency",
+    "section_code": "E",
+    "section": "Financial information",
+    "field_type": "select",
+    "required": false,
+    "default_value": "",
+    "options": [
+      "One-time",
+      "Weekly",
+      "Monthly",
+      "Quarterly",
+      "Annually",
+      "Milestone based"
+    ],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 72,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 73,
+    "field_key": "payment_due_date",
+    "label": "Payment due date",
+    "section_code": "E",
+    "section": "Financial information",
+    "field_type": "date",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 73,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 74,
+    "field_key": "payment_terms",
+    "label": "Payment terms",
+    "section_code": "E",
+    "section": "Financial information",
+    "field_type": "textarea",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 74,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 75,
+    "field_key": "tax_percentage",
+    "label": "Tax percentage",
+    "section_code": "E",
+    "section": "Financial information",
+    "field_type": "number",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 75,
+    "is_sensitive": true,
+    "is_active": true
+  },
+  {
+    "number": 76,
+    "field_key": "tax_amount",
+    "label": "Tax amount",
+    "section_code": "E",
+    "section": "Financial information",
+    "field_type": "currency",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 76,
+    "is_sensitive": true,
+    "is_active": true
+  },
+  {
+    "number": 77,
+    "field_key": "discount_percentage",
+    "label": "Discount percentage",
+    "section_code": "E",
+    "section": "Financial information",
+    "field_type": "number",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 77,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 78,
+    "field_key": "discount_amount",
+    "label": "Discount amount",
+    "section_code": "E",
+    "section": "Financial information",
+    "field_type": "currency",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 78,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 79,
+    "field_key": "late_payment_penalty",
+    "label": "Late payment penalty",
+    "section_code": "E",
+    "section": "Financial information",
+    "field_type": "currency",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 79,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 80,
+    "field_key": "interest_rate",
+    "label": "Interest rate",
+    "section_code": "E",
+    "section": "Financial information",
+    "field_type": "number",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 80,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 81,
+    "field_key": "refund_amount",
+    "label": "Refund amount",
+    "section_code": "E",
+    "section": "Financial information",
+    "field_type": "currency",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 81,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 82,
+    "field_key": "invoice_reference",
+    "label": "Invoice reference",
+    "section_code": "E",
+    "section": "Financial information",
+    "field_type": "text",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 82,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 83,
+    "field_key": "installment_amount",
+    "label": "Installment amount",
+    "section_code": "E",
+    "section": "Financial information",
+    "field_type": "currency",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 83,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 84,
+    "field_key": "number_of_installments",
+    "label": "Number of installments",
+    "section_code": "E",
+    "section": "Financial information",
+    "field_type": "number",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 84,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 85,
+    "field_key": "financial_remarks",
+    "label": "Financial remarks",
+    "section_code": "E",
+    "section": "Financial information",
+    "field_type": "textarea",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 5000
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 85,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 86,
+    "field_key": "property_or_asset_name",
+    "label": "Property or asset name",
+    "section_code": "F",
+    "section": "Property and asset information",
+    "field_type": "text",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 86,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 87,
+    "field_key": "property_type",
+    "label": "Property type",
+    "section_code": "F",
+    "section": "Property and asset information",
+    "field_type": "text",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 87,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 88,
+    "field_key": "property_identification_number",
+    "label": "Property identification number",
+    "section_code": "F",
+    "section": "Property and asset information",
+    "field_type": "text",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 88,
+    "is_sensitive": true,
+    "is_active": true
+  },
+  {
+    "number": 89,
+    "field_key": "property_address",
+    "label": "Property address",
+    "section_code": "F",
+    "section": "Property and asset information",
+    "field_type": "text",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 89,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 90,
+    "field_key": "property_city",
+    "label": "Property city",
+    "section_code": "F",
+    "section": "Property and asset information",
+    "field_type": "text",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 90,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 91,
+    "field_key": "property_state",
+    "label": "Property state",
+    "section_code": "F",
+    "section": "Property and asset information",
+    "field_type": "text",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 91,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 92,
+    "field_key": "property_postal_code",
+    "label": "Property postal code",
+    "section_code": "F",
+    "section": "Property and asset information",
+    "field_type": "text",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 92,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 93,
+    "field_key": "property_area",
+    "label": "Property area",
+    "section_code": "F",
+    "section": "Property and asset information",
+    "field_type": "number",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 93,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 94,
+    "field_key": "area_measurement_unit",
+    "label": "Area measurement unit",
+    "section_code": "F",
+    "section": "Property and asset information",
+    "field_type": "text",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 94,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 95,
+    "field_key": "asset_serial_number",
+    "label": "Asset serial number",
+    "section_code": "F",
+    "section": "Property and asset information",
+    "field_type": "text",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 95,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 96,
+    "field_key": "asset_registration_number",
+    "label": "Asset registration number",
+    "section_code": "F",
+    "section": "Property and asset information",
+    "field_type": "text",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 96,
+    "is_sensitive": true,
+    "is_active": true
+  },
+  {
+    "number": 97,
+    "field_key": "asset_condition",
+    "label": "Asset condition",
+    "section_code": "F",
+    "section": "Property and asset information",
+    "field_type": "text",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 97,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 98,
+    "field_key": "asset_valuation",
+    "label": "Asset valuation",
+    "section_code": "F",
+    "section": "Property and asset information",
+    "field_type": "currency",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 98,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 99,
+    "field_key": "ownership_details",
+    "label": "Ownership details",
+    "section_code": "F",
+    "section": "Property and asset information",
+    "field_type": "textarea",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 5000
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 99,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 100,
+    "field_key": "asset_supporting_attachment",
+    "label": "Asset supporting attachment",
+    "section_code": "F",
+    "section": "Property and asset information",
+    "field_type": "file",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 100,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 101,
+    "field_key": "scope_of_agreement",
+    "label": "Scope of agreement",
+    "section_code": "G",
+    "section": "Agreement terms",
+    "field_type": "textarea",
+    "required": true,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 5000
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 101,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 102,
+    "field_key": "purpose_of_agreement",
+    "label": "Purpose of agreement",
+    "section_code": "G",
+    "section": "Agreement terms",
+    "field_type": "textarea",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 5000
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 102,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 103,
+    "field_key": "general_terms",
+    "label": "General terms",
+    "section_code": "G",
+    "section": "Agreement terms",
+    "field_type": "textarea",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 5000
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 103,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 104,
+    "field_key": "special_terms",
+    "label": "Special terms",
+    "section_code": "G",
+    "section": "Agreement terms",
+    "field_type": "textarea",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 5000
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 104,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 105,
+    "field_key": "responsibilities_of_first_party",
+    "label": "Responsibilities of first party",
+    "section_code": "G",
+    "section": "Agreement terms",
+    "field_type": "textarea",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 5000
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 105,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 106,
+    "field_key": "responsibilities_of_second_party",
+    "label": "Responsibilities of second party",
+    "section_code": "G",
+    "section": "Agreement terms",
+    "field_type": "textarea",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 5000
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 106,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 107,
+    "field_key": "deliverables",
+    "label": "Deliverables",
+    "section_code": "G",
+    "section": "Agreement terms",
+    "field_type": "textarea",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 5000
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 107,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 108,
+    "field_key": "delivery_schedule",
+    "label": "Delivery schedule",
+    "section_code": "G",
+    "section": "Agreement terms",
+    "field_type": "textarea",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 5000
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 108,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 109,
+    "field_key": "acceptance_criteria",
+    "label": "Acceptance criteria",
+    "section_code": "G",
+    "section": "Agreement terms",
+    "field_type": "textarea",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 5000
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 109,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 110,
+    "field_key": "confidentiality_clause",
+    "label": "Confidentiality clause",
+    "section_code": "G",
+    "section": "Agreement terms",
+    "field_type": "textarea",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 5000
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 110,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 111,
+    "field_key": "intellectual_property_clause",
+    "label": "Intellectual property clause",
+    "section_code": "G",
+    "section": "Agreement terms",
+    "field_type": "textarea",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 5000
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 111,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 112,
+    "field_key": "liability_clause",
+    "label": "Liability clause",
+    "section_code": "G",
+    "section": "Agreement terms",
+    "field_type": "textarea",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 5000
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 112,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 113,
+    "field_key": "indemnification_clause",
+    "label": "Indemnification clause",
+    "section_code": "G",
+    "section": "Agreement terms",
+    "field_type": "textarea",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 5000
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 113,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 114,
+    "field_key": "warranty_clause",
+    "label": "Warranty clause",
+    "section_code": "G",
+    "section": "Agreement terms",
+    "field_type": "textarea",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 5000
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 114,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 115,
+    "field_key": "termination_clause",
+    "label": "Termination clause",
+    "section_code": "G",
+    "section": "Agreement terms",
+    "field_type": "textarea",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 5000
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 115,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 116,
+    "field_key": "termination_notice_period",
+    "label": "Termination notice period",
+    "section_code": "G",
+    "section": "Agreement terms",
+    "field_type": "text",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 116,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 117,
+    "field_key": "renewal_clause",
+    "label": "Renewal clause",
+    "section_code": "G",
+    "section": "Agreement terms",
+    "field_type": "textarea",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 5000
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 117,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 118,
+    "field_key": "force_majeure_clause",
+    "label": "Force majeure clause",
+    "section_code": "G",
+    "section": "Agreement terms",
+    "field_type": "textarea",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 5000
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 118,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 119,
+    "field_key": "dispute_resolution_clause",
+    "label": "Dispute resolution clause",
+    "section_code": "G",
+    "section": "Agreement terms",
+    "field_type": "textarea",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 5000
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 119,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 120,
+    "field_key": "governing_law",
+    "label": "Governing law",
+    "section_code": "G",
+    "section": "Agreement terms",
+    "field_type": "text",
+    "required": true,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 120,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 121,
+    "field_key": "job_title",
+    "label": "Job title",
+    "section_code": "H",
+    "section": "Employment and service information",
+    "field_type": "text",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 121,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 122,
+    "field_key": "department",
+    "label": "Department",
+    "section_code": "H",
+    "section": "Employment and service information",
+    "field_type": "text",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 122,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 123,
+    "field_key": "employment_type",
+    "label": "Employment type",
+    "section_code": "H",
+    "section": "Employment and service information",
+    "field_type": "select",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 123,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 124,
+    "field_key": "reporting_manager",
+    "label": "Reporting manager",
+    "section_code": "H",
+    "section": "Employment and service information",
+    "field_type": "text",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 124,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 125,
+    "field_key": "work_location",
+    "label": "Work location",
+    "section_code": "H",
+    "section": "Employment and service information",
+    "field_type": "text",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 125,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 126,
+    "field_key": "working_hours",
+    "label": "Working hours",
+    "section_code": "H",
+    "section": "Employment and service information",
+    "field_type": "text",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 126,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 127,
+    "field_key": "working_days",
+    "label": "Working days",
+    "section_code": "H",
+    "section": "Employment and service information",
+    "field_type": "text",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 127,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 128,
+    "field_key": "probation_period",
+    "label": "Probation period",
+    "section_code": "H",
+    "section": "Employment and service information",
+    "field_type": "text",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 128,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 129,
+    "field_key": "salary_or_service_fee",
+    "label": "Salary or service fee",
+    "section_code": "H",
+    "section": "Employment and service information",
+    "field_type": "currency",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 129,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 130,
+    "field_key": "compensation_frequency",
+    "label": "Compensation frequency",
+    "section_code": "H",
+    "section": "Employment and service information",
+    "field_type": "select",
+    "required": false,
+    "default_value": "",
+    "options": [
+      "One-time",
+      "Weekly",
+      "Monthly",
+      "Quarterly",
+      "Annually",
+      "Milestone based"
+    ],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 130,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 131,
+    "field_key": "leave_entitlement",
+    "label": "Leave entitlement",
+    "section_code": "H",
+    "section": "Employment and service information",
+    "field_type": "text",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 131,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 132,
+    "field_key": "benefits",
+    "label": "Benefits",
+    "section_code": "H",
+    "section": "Employment and service information",
+    "field_type": "textarea",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 5000
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 132,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 133,
+    "field_key": "notice_period",
+    "label": "Notice period",
+    "section_code": "H",
+    "section": "Employment and service information",
+    "field_type": "text",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 133,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 134,
+    "field_key": "service_description",
+    "label": "Service description",
+    "section_code": "H",
+    "section": "Employment and service information",
+    "field_type": "textarea",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 5000
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 134,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 135,
+    "field_key": "performance_requirements",
+    "label": "Performance requirements",
+    "section_code": "H",
+    "section": "Employment and service information",
+    "field_type": "textarea",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 5000
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 135,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 136,
+    "field_key": "first_witness_name",
+    "label": "First witness name",
+    "section_code": "I",
+    "section": "Witness information",
+    "field_type": "text",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 136,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 137,
+    "field_key": "first_witness_email",
+    "label": "First witness email",
+    "section_code": "I",
+    "section": "Witness information",
+    "field_type": "email",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 137,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 138,
+    "field_key": "first_witness_phone",
+    "label": "First witness phone",
+    "section_code": "I",
+    "section": "Witness information",
+    "field_type": "phone",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 138,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 139,
+    "field_key": "first_witness_address",
+    "label": "First witness address",
+    "section_code": "I",
+    "section": "Witness information",
+    "field_type": "text",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 139,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 140,
+    "field_key": "first_witness_signature",
+    "label": "First witness signature",
+    "section_code": "I",
+    "section": "Witness information",
+    "field_type": "signature",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 140,
+    "is_sensitive": true,
+    "is_active": true
+  },
+  {
+    "number": 141,
+    "field_key": "second_witness_name",
+    "label": "Second witness name",
+    "section_code": "I",
+    "section": "Witness information",
+    "field_type": "text",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 141,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 142,
+    "field_key": "second_witness_email",
+    "label": "Second witness email",
+    "section_code": "I",
+    "section": "Witness information",
+    "field_type": "email",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 142,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 143,
+    "field_key": "second_witness_phone",
+    "label": "Second witness phone",
+    "section_code": "I",
+    "section": "Witness information",
+    "field_type": "phone",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 143,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 144,
+    "field_key": "second_witness_address",
+    "label": "Second witness address",
+    "section_code": "I",
+    "section": "Witness information",
+    "field_type": "text",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 144,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 145,
+    "field_key": "second_witness_signature",
+    "label": "Second witness signature",
+    "section_code": "I",
+    "section": "Witness information",
+    "field_type": "signature",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 145,
+    "is_sensitive": true,
+    "is_active": true
+  },
+  {
+    "number": 146,
+    "field_key": "first_party_signer_name",
+    "label": "First party signer name",
+    "section_code": "J",
+    "section": "Signature information",
+    "field_type": "text",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 146,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 147,
+    "field_key": "first_party_signature",
+    "label": "First party signature",
+    "section_code": "J",
+    "section": "Signature information",
+    "field_type": "signature",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 147,
+    "is_sensitive": true,
+    "is_active": true
+  },
+  {
+    "number": 148,
+    "field_key": "first_party_signature_method",
+    "label": "First party signature method",
+    "section_code": "J",
+    "section": "Signature information",
+    "field_type": "text",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 148,
+    "is_sensitive": true,
+    "is_active": true
+  },
+  {
+    "number": 149,
+    "field_key": "first_party_signing_date",
+    "label": "First party signing date",
+    "section_code": "J",
+    "section": "Signature information",
+    "field_type": "date",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 149,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 150,
+    "field_key": "first_party_signing_time",
+    "label": "First party signing time",
+    "section_code": "J",
+    "section": "Signature information",
+    "field_type": "time",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 150,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 151,
+    "field_key": "second_party_signer_name",
+    "label": "Second party signer name",
+    "section_code": "J",
+    "section": "Signature information",
+    "field_type": "text",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 151,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 152,
+    "field_key": "second_party_signature",
+    "label": "Second party signature",
+    "section_code": "J",
+    "section": "Signature information",
+    "field_type": "signature",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 152,
+    "is_sensitive": true,
+    "is_active": true
+  },
+  {
+    "number": 153,
+    "field_key": "second_party_signature_method",
+    "label": "Second party signature method",
+    "section_code": "J",
+    "section": "Signature information",
+    "field_type": "text",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 153,
+    "is_sensitive": true,
+    "is_active": true
+  },
+  {
+    "number": 154,
+    "field_key": "second_party_signing_date",
+    "label": "Second party signing date",
+    "section_code": "J",
+    "section": "Signature information",
+    "field_type": "date",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 154,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 155,
+    "field_key": "second_party_signing_time",
+    "label": "Second party signing time",
+    "section_code": "J",
+    "section": "Signature information",
+    "field_type": "time",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 155,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 156,
+    "field_key": "third_party_signer_name",
+    "label": "Third party signer name",
+    "section_code": "J",
+    "section": "Signature information",
+    "field_type": "text",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 156,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 157,
+    "field_key": "third_party_signature",
+    "label": "Third party signature",
+    "section_code": "J",
+    "section": "Signature information",
+    "field_type": "signature",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 157,
+    "is_sensitive": true,
+    "is_active": true
+  },
+  {
+    "number": 158,
+    "field_key": "third_party_signing_date",
+    "label": "Third party signing date",
+    "section_code": "J",
+    "section": "Signature information",
+    "field_type": "date",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 158,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 159,
+    "field_key": "signature_consent",
+    "label": "Signature consent",
+    "section_code": "J",
+    "section": "Signature information",
+    "field_type": "text",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 159,
+    "is_sensitive": true,
+    "is_active": true
+  },
+  {
+    "number": 160,
+    "field_key": "signing_completion_status",
+    "label": "Signing completion status",
+    "section_code": "J",
+    "section": "Signature information",
+    "field_type": "select",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 160,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 161,
+    "field_key": "signing_latitude",
+    "label": "Signing latitude",
+    "section_code": "K",
+    "section": "Location and device information",
+    "field_type": "number",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 161,
+    "is_sensitive": true,
+    "is_active": true
+  },
+  {
+    "number": 162,
+    "field_key": "signing_longitude",
+    "label": "Signing longitude",
+    "section_code": "K",
+    "section": "Location and device information",
+    "field_type": "number",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 162,
+    "is_sensitive": true,
+    "is_active": true
+  },
+  {
+    "number": 163,
+    "field_key": "location_accuracy",
+    "label": "Location accuracy",
+    "section_code": "K",
+    "section": "Location and device information",
+    "field_type": "number",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 163,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 164,
+    "field_key": "location_capture_timestamp",
+    "label": "Location capture timestamp",
+    "section_code": "K",
+    "section": "Location and device information",
+    "field_type": "text",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 164,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 165,
+    "field_key": "location_permission_status",
+    "label": "Location permission status",
+    "section_code": "K",
+    "section": "Location and device information",
+    "field_type": "select",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 165,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 166,
+    "field_key": "signing_city",
+    "label": "Signing city",
+    "section_code": "K",
+    "section": "Location and device information",
+    "field_type": "text",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 166,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 167,
+    "field_key": "signing_state",
+    "label": "Signing state",
+    "section_code": "K",
+    "section": "Location and device information",
+    "field_type": "text",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 167,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 168,
+    "field_key": "signing_country",
+    "label": "Signing country",
+    "section_code": "K",
+    "section": "Location and device information",
+    "field_type": "text",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 168,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 169,
+    "field_key": "signing_timezone",
+    "label": "Signing timezone",
+    "section_code": "K",
+    "section": "Location and device information",
+    "field_type": "time",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 169,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 170,
+    "field_key": "signing_weekday",
+    "label": "Signing weekday",
+    "section_code": "K",
+    "section": "Location and device information",
+    "field_type": "text",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 170,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 171,
+    "field_key": "signing_date",
+    "label": "Signing date",
+    "section_code": "K",
+    "section": "Location and device information",
+    "field_type": "date",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 171,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 172,
+    "field_key": "signing_time",
+    "label": "Signing time",
+    "section_code": "K",
+    "section": "Location and device information",
+    "field_type": "time",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 172,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 173,
+    "field_key": "device_type",
+    "label": "Device type",
+    "section_code": "K",
+    "section": "Location and device information",
+    "field_type": "text",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 173,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 174,
+    "field_key": "browser_information",
+    "label": "Browser information",
+    "section_code": "K",
+    "section": "Location and device information",
+    "field_type": "text",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 174,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 175,
+    "field_key": "location_consent_record",
+    "label": "Location consent record",
+    "section_code": "K",
+    "section": "Location and device information",
+    "field_type": "textarea",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 5000
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 175,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 176,
+    "field_key": "agreement_creator",
+    "label": "Agreement creator",
+    "section_code": "L",
+    "section": "Approval and workflow information",
+    "field_type": "text",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 176,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 177,
+    "field_key": "assigned_reviewer",
+    "label": "Assigned reviewer",
+    "section_code": "L",
+    "section": "Approval and workflow information",
+    "field_type": "text",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 177,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 178,
+    "field_key": "assigned_approver",
+    "label": "Assigned approver",
+    "section_code": "L",
+    "section": "Approval and workflow information",
+    "field_type": "text",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 178,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 179,
+    "field_key": "approval_status",
+    "label": "Approval status",
+    "section_code": "L",
+    "section": "Approval and workflow information",
+    "field_type": "select",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 179,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 180,
+    "field_key": "approval_date",
+    "label": "Approval date",
+    "section_code": "L",
+    "section": "Approval and workflow information",
+    "field_type": "date",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 180,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 181,
+    "field_key": "reviewer_comments",
+    "label": "Reviewer comments",
+    "section_code": "L",
+    "section": "Approval and workflow information",
+    "field_type": "textarea",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 5000
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 181,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 182,
+    "field_key": "approver_comments",
+    "label": "Approver comments",
+    "section_code": "L",
+    "section": "Approval and workflow information",
+    "field_type": "textarea",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 5000
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 182,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 183,
+    "field_key": "signing_workflow_type",
+    "label": "Signing workflow type",
+    "section_code": "L",
+    "section": "Approval and workflow information",
+    "field_type": "select",
+    "required": false,
+    "default_value": "",
+    "options": [
+      "Sequential",
+      "Parallel"
+    ],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 183,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 184,
+    "field_key": "signing_sequence",
+    "label": "Signing sequence",
+    "section_code": "L",
+    "section": "Approval and workflow information",
+    "field_type": "text",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 184,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 185,
+    "field_key": "workflow_completion_date",
+    "label": "Workflow completion date",
+    "section_code": "L",
+    "section": "Approval and workflow information",
+    "field_type": "date",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 185,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 186,
+    "field_key": "invitation_recipient",
+    "label": "Invitation recipient",
+    "section_code": "M",
+    "section": "Communication information",
+    "field_type": "text",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 186,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 187,
+    "field_key": "invitation_subject",
+    "label": "Invitation subject",
+    "section_code": "M",
+    "section": "Communication information",
+    "field_type": "text",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 187,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 188,
+    "field_key": "invitation_message",
+    "label": "Invitation message",
+    "section_code": "M",
+    "section": "Communication information",
+    "field_type": "text",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 188,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 189,
+    "field_key": "invitation_sent_timestamp",
+    "label": "Invitation sent timestamp",
+    "section_code": "M",
+    "section": "Communication information",
+    "field_type": "text",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 189,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 190,
+    "field_key": "invitation_delivery_status",
+    "label": "Invitation delivery status",
+    "section_code": "M",
+    "section": "Communication information",
+    "field_type": "text",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 190,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 191,
+    "field_key": "reminder_frequency",
+    "label": "Reminder frequency",
+    "section_code": "M",
+    "section": "Communication information",
+    "field_type": "text",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 191,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 192,
+    "field_key": "last_reminder_timestamp",
+    "label": "Last reminder timestamp",
+    "section_code": "M",
+    "section": "Communication information",
+    "field_type": "text",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 192,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 193,
+    "field_key": "communication_channel",
+    "label": "Communication channel",
+    "section_code": "M",
+    "section": "Communication information",
+    "field_type": "select",
+    "required": false,
+    "default_value": "",
+    "options": [
+      "Email",
+      "In-app",
+      "SMS",
+      "WhatsApp"
+    ],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 193,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 194,
+    "field_key": "notification_preference",
+    "label": "Notification preference",
+    "section_code": "M",
+    "section": "Communication information",
+    "field_type": "select",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 194,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 195,
+    "field_key": "communication_history",
+    "label": "Communication history",
+    "section_code": "M",
+    "section": "Communication information",
+    "field_type": "textarea",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 5000
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 195,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 196,
+    "field_key": "supporting_document",
+    "label": "Supporting document",
+    "section_code": "N",
+    "section": "Additional document information",
+    "field_type": "file",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 196,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 197,
+    "field_key": "additional_attachment",
+    "label": "Additional attachment",
+    "section_code": "N",
+    "section": "Additional document information",
+    "field_type": "file",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 197,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 198,
+    "field_key": "annexure_title",
+    "label": "Annexure title",
+    "section_code": "N",
+    "section": "Additional document information",
+    "field_type": "text",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 198,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 199,
+    "field_key": "annexure_content",
+    "label": "Annexure content",
+    "section_code": "N",
+    "section": "Additional document information",
+    "field_type": "textarea",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 5000
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 199,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 200,
+    "field_key": "agreement_notes",
+    "label": "Agreement notes",
+    "section_code": "N",
+    "section": "Additional document information",
+    "field_type": "textarea",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 5000
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 200,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 201,
+    "field_key": "internal_comments",
+    "label": "Internal comments",
+    "section_code": "N",
+    "section": "Additional document information",
+    "field_type": "textarea",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 5000
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 201,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 202,
+    "field_key": "external_comments",
+    "label": "External comments",
+    "section_code": "N",
+    "section": "Additional document information",
+    "field_type": "textarea",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 5000
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 202,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 203,
+    "field_key": "custom_clause",
+    "label": "Custom clause",
+    "section_code": "N",
+    "section": "Additional document information",
+    "field_type": "textarea",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 5000
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 203,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 204,
+    "field_key": "custom_field_1",
+    "label": "Custom field 1",
+    "section_code": "N",
+    "section": "Additional document information",
+    "field_type": "text",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 204,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 205,
+    "field_key": "custom_field_2",
+    "label": "Custom field 2",
+    "section_code": "N",
+    "section": "Additional document information",
+    "field_type": "text",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 205,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 206,
+    "field_key": "custom_field_3",
+    "label": "Custom field 3",
+    "section_code": "N",
+    "section": "Additional document information",
+    "field_type": "text",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 206,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 207,
+    "field_key": "document_version",
+    "label": "Document version",
+    "section_code": "N",
+    "section": "Additional document information",
+    "field_type": "text",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 207,
+    "is_sensitive": false,
+    "is_active": true
+  },
+  {
+    "number": 208,
+    "field_key": "document_checksum",
+    "label": "Document checksum",
+    "section_code": "N",
+    "section": "Additional document information",
+    "field_type": "text",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 208,
+    "is_sensitive": true,
+    "is_active": true
+  },
+  {
+    "number": 209,
+    "field_key": "archive_status",
+    "label": "Archive status",
+    "section_code": "N",
+    "section": "Additional document information",
+    "field_type": "select",
+    "required": false,
+    "default_value": "",
+    "options": [],
+    "validation": {
+      "max_length": 500
+    },
+    "visibility": {
+      "roles": [
+        "Super Administrator",
+        "Organization Administrator",
+        "Agreement Creator",
+        "Reviewer",
+        "Signatory",
+        "Viewer"
+      ]
+    },
+    "sort_order": 209,
+    "is_sensitive": false,
+    "is_active": true
+  }
+]
